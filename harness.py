@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+
 """
 LM Studio Agent Harness - single-file installer and control CLI.
 
